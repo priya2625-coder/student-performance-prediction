@@ -2,7 +2,7 @@
 # Student Performance Prediction
 
 ## Project Overview
-This project uses machine learning to predict students' examination scores based on academic, lifestyle, and socioeconomic factors.
+This project uses machine learning to predict students examination scores based on academic, lifestyle, and socioeconomic factors.
 
 ## Objectives
 - Explore student performance data.
